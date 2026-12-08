@@ -2,8 +2,8 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For you, always</title><style>
 *{box-sizing:border-box}body{margin:0;background:#080e25;color:#f6e7dc;font-family:Georgia,serif;overflow:hidden}canvas{display:block;width:100vw;height:100dvh}#intro{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:transparent;transition:opacity 1s;z-index:2;padding:24px}h1{font-weight:400;font-size:clamp(28px,6vw,46px)}button{font:inherit;color:#f6e7dc;background:transparent;border:1px solid #a98b85;border-radius:30px;padding:12px 24px;cursor:pointer}#replay{position:fixed;bottom:14px;right:14px;font-size:12px;display:none}#intro.hide{opacity:0;pointer-events:none}
 </style></head><body><canvas id="garden" aria-label="Animated bouquet of lilies and anthuriums made of text"></canvas><div id="intro"><p>✧</p><h1>I have something for you...</h1><button id="open">Open your flowers</button></div><button id="replay">Bloom again ↻</button><script>
-const MESSAGE = 'For you, always.';
-const SUBTITLE = 'Flowers that will never fade.';
+const MESSAGE = 'For you, my love. Always.';
+const SUBTITLE = 'May these flowers bloom forever, as my love for you will.';
 const canvas=document.querySelector('#garden'),ctx=canvas.getContext('2d');
 let start=Infinity, points=[],seed=27;
 function rand(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
